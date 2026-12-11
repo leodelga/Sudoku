@@ -1,0 +1,9 @@
+{
+  "name": "sudoku-oled",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test",
+    "pack-puzzles": "node pack-puzzles.mjs"
+  }
+}

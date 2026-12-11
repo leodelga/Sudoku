@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#000000">
+  <meta name="color-scheme" content="dark">
+  <meta name="description" content="Sudoku with four difficulty levels, an OLED black theme, and offline play.">
+  <title>Sudoku</title>
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="icon" href="./icon-192.png">
+  <link rel="apple-touch-icon" href="./apple-touch-icon.png">
+  <link rel="stylesheet" href="./style.css">
+  <script type="module" src="./app.js"></script>
+</head>
+<body>
+  <main id="game" class="game" aria-label="Sudoku">
+    <header class="header">
+      <h1 id="difficulty">Sudoku</h1>
+      <time id="clock" aria-label="Elapsed time">00:00:00</time>
+      <button id="pause" class="action pause" type="button" data-icon="pause" disabled>Pause</button>
+      <p id="progress" class="progress"></p>
+    </header>
+    <div class="board-frame">
+      <div id="board" class="board" role="grid" aria-label="Sudoku board" aria-rowcount="9" aria-colcount="9"></div>
+    </div>
+    <section class="controls" aria-label="Game controls">
+      <button id="undo" class="action" type="button" data-icon="undo" disabled>Undo</button>
+      <div id="pad" class="pad" role="group" aria-label="Number pad"></div>
+      <button id="redo" class="action" type="button" data-icon="redo" disabled>Redo</button>
+      <button id="hint" class="action" type="button" data-icon="hint" disabled>Hint</button>
+      <button id="restart" class="action" type="button" data-icon="restart" disabled>Restart</button>
+      <button id="notes" class="action" type="button" data-icon="notes" aria-pressed="false" disabled>Notes</button>
+      <button id="erase" class="action" type="button" data-icon="erase" disabled>Erase</button>
+    </section>
+    <p id="notice" class="notice" role="status" hidden></p>
+    <noscript><p>Enable JavaScript to play Sudoku.</p></noscript>
+  </main>
+  <dialog id="menu" aria-labelledby="menu-title" aria-describedby="menu-detail">
+    <form method="dialog" class="menu-inner">
+      <span id="menu-icon" class="menu-icon" aria-hidden="true"></span>
+      <h2 id="menu-title"></h2>
+      <p id="menu-detail"></p>
+      <fieldset id="levels" hidden>
+        <legend>Difficulty</legend>
+        <label><input type="radio" name="level" value="0"><span>Easy</span></label>
+        <label><input type="radio" name="level" value="1"><span>Normal</span></label>
+        <label><input type="radio" name="level" value="2"><span>Hard</span></label>
+        <label><input type="radio" name="level" value="3"><span>Expert</span></label>
+      </fieldset>
+      <div class="menu-actions">
+        <button id="secondary" class="action" type="button"></button>
+        <button id="primary" class="action emphasized" type="button"></button>
+      </div>
+    </form>
+  </dialog>
+</body>
+</html>

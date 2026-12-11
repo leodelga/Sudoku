@@ -1,0 +1,13 @@
+{
+  "source": "https://github.com/grantm/sudoku-exchange-puzzle-bank",
+  "revision": "d8c8ebaee0c08c412cfba96af1923dfa61c83317",
+  "local_import": false,
+  "puzzles_per_difficulty": 12,
+  "selected_records_sha256": {
+    "easy": "818f7af43faf327749017e29f418fc9cc3a347d38d7405defcf792c08658373e",
+    "medium": "e9fe5b639ee5593cb259a0475d2bc1a657148f23c2e7012073e3653adae1a995",
+    "hard": "29733f6e9e11fe863cd1e7fd7bff57a5603674e34b8b52cc1f00b4b69d40e83e",
+    "diabolical": "15ac22d683046b3312a3a91663ece1588dd50152bc519f861db513838af99c2a"
+  },
+  "license": "Public domain dedication; see LICENSE.sudoku-exchange.txt"
+}
